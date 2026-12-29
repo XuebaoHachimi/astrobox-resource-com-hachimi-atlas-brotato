@@ -32,7 +32,7 @@
       "media/25-disclaimer.png"
     ],
     "icon": "media/icon.png",
-    "cover": "media/cover.png",
+    "cover": "media/土豆兄弟-窄白边版.png",
     "author": [
       {
         "name": "easejun",
@@ -45,11 +45,6 @@
       "title": "游戏主页",
       "url": "https://atlashub.cn/?game=hachimi.brotato",
       "icon": "globe"
-    },
-    {
-      "title": "插件安装",
-      "url": "https://atlashub.cn/#astrobox",
-      "icon": "package"
     },
     {
       "title": "AtlasHub用户交流群",
