@@ -142,14 +142,6 @@
       "data": {
         "game_id": "hachimi.brotato"
       }
-    },
-    "bundledResources": {
-      "required": [
-        {
-          "type": "plugin",
-          "id": "AtlasHub"
-        }
-      ]
     }
   }
 }
