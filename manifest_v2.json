@@ -1,0 +1,155 @@
+{
+  "item": {
+    "id": "com.hachimi.atlas.brotato",
+    "restype": "other",
+    "name": "土豆兄弟",
+    "description": "最后三秒，怪群正堵着退路，地上还有一堆材料。冲回去捡，还是先保住这条命？\n\n在手环上单指拖动，武器自动瞄准开火。带六把冲锋枪扫开一条路，或用拳套和小刀贴身突围。每波结束后，挑选升级，合成武器，把暂时买不起的好东西锁在商店里。\n\n本体有 50 位角色、62 种武器和 209 件道具。挺过 20 波后，还可以挑战无尽模式。支持三份独立存档、随时暂停和分阶段续玩。简体中文，无音频。\n\n【购买与安装】\n这是非官方手环版，本体需付费。点击安装后由 AtlasHub 插件接管，按提示打开 AtlasHub，核对手环尾号并登录。首次使用需安装手环端管理器。请先确认固件兼容，再购买本体或使用已有授权安装。点击安装不会自动扣款。\n\n每份授权绑定所选的一只手环。原账号在同一手环上可重装，换另一只手环需另购授权。预览图前 12 张为 Pro 大屏版，后 12 张为窄屏版。两组图中的「深海魔怪」和「史前惧兽」均为单独付费的可选扩展，本体可独立游玩。\n\n如需帮助，请在 AtlasHub 登录后前往「我的」中的「反馈与工单」。",
+    "preview": [
+      "media/01-pro-home.png",
+      "media/02-pro-heroes.png",
+      "media/03-pro-weapons.png",
+      "media/04-pro-opening.png",
+      "media/05-pro-combat.png",
+      "media/06-pro-sweep.png",
+      "media/07-pro-upgrade.png",
+      "media/08-pro-shop.png",
+      "media/09-pro-boss.png",
+      "media/10-pro-dlc.png",
+      "media/11-pro-abyss.png",
+      "media/12-pro-primal.png",
+      "media/13-narrow-home.png",
+      "media/14-narrow-heroes.png",
+      "media/15-narrow-weapons.png",
+      "media/16-narrow-opening.png",
+      "media/17-narrow-combat.png",
+      "media/18-narrow-sweep.png",
+      "media/19-narrow-upgrade.png",
+      "media/20-narrow-shop.png",
+      "media/21-narrow-boss.png",
+      "media/22-narrow-dlc.png",
+      "media/23-narrow-abyss.png",
+      "media/24-narrow-primal.png",
+      "media/25-disclaimer.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "easejun",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "土豆兄弟 · 游戏主页",
+      "url": "https://atlashub.cn/?game=hachimi.brotato",
+      "icon": "globe"
+    },
+    {
+      "title": "AtlasHub 插件安装",
+      "url": "https://atlashub.cn/#astrobox",
+      "icon": "package"
+    },
+    {
+      "title": "AtlasHub 常见问题",
+      "url": "https://atlashub.cn/#faq",
+      "icon": "book-open"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.3.0",
+      "file_name": "",
+      "versionCode": 7,
+      "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "背包新增武器本波和上一波伤害统计，部分装备还可查看本局获得的属性、节省的材料和炮塔伤害等。\n角色、道具和升级词条新增属性图标与颜色提示，武器详情标明近战、远战及伤害加成来源。统一词条字号，优化小屏换行和分页。\n点击主要属性可查看本局实际效果，次要属性和「怎么玩」按启用的 DLC 显示相关词条。进化条向右显示机械化，向左显示异变，并修正诱变剂说明。\n新增敌人死亡动画，优化移动、跳跃和受击表现，补充「史前惧兽」的攻击动作。波末单独显示收获收益及属性变化。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.3.0",
+      "file_name": "",
+      "versionCode": 7,
+      "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "背包新增武器本波和上一波伤害统计，部分装备还可查看本局获得的属性、节省的材料和炮塔伤害等。\n角色、道具和升级词条新增属性图标与颜色提示，武器详情标明近战、远战及伤害加成来源。统一词条字号，优化小屏换行和分页。\n点击主要属性可查看本局实际效果，次要属性和「怎么玩」按启用的 DLC 显示相关词条。进化条向右显示机械化，向左显示异变，并修正诱变剂说明。\n新增敌人死亡动画，优化移动、跳跃和受击表现，补充「史前惧兽」的攻击动作。波末单独显示收获收益及属性变化。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.3.0",
+      "file_name": "",
+      "versionCode": 7,
+      "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "背包新增武器本波和上一波伤害统计，部分装备还可查看本局获得的属性、节省的材料和炮塔伤害等。\n角色、道具和升级词条新增属性图标与颜色提示，武器详情标明近战、远战及伤害加成来源。统一词条字号，优化小屏换行和分页。\n点击主要属性可查看本局实际效果，次要属性和「怎么玩」按启用的 DLC 显示相关词条。进化条向右显示机械化，向左显示异变，并修正诱变剂说明。\n新增敌人死亡动画，优化移动、跳跃和受击表现，补充「史前惧兽」的攻击动作。波末单独显示收获收益及属性变化。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.3.0",
+      "file_name": "",
+      "versionCode": 7,
+      "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "背包新增武器本波和上一波伤害统计，部分装备还可查看本局获得的属性、节省的材料和炮塔伤害等。\n角色、道具和升级词条新增属性图标与颜色提示，武器详情标明近战、远战及伤害加成来源。统一词条字号，优化小屏换行和分页。\n点击主要属性可查看本局实际效果，次要属性和「怎么玩」按启用的 DLC 显示相关词条。进化条向右显示机械化，向左显示异变，并修正诱变剂说明。\n新增敌人死亡动画，优化移动、跳跃和受击表现，补充「史前惧兽」的攻击动作。波末单独显示收获收益及属性变化。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.3.0",
+      "file_name": "",
+      "versionCode": 7,
+      "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "背包新增武器本波和上一波伤害统计，部分装备还可查看本局获得的属性、节省的材料和炮塔伤害等。\n角色、道具和升级词条新增属性图标与颜色提示，武器详情标明近战、远战及伤害加成来源。统一词条字号，优化小屏换行和分页。\n点击主要属性可查看本局实际效果，次要属性和「怎么玩」按启用的 DLC 显示相关词条。进化条向右显示机械化，向左显示异变，并修正诱变剂说明。\n新增敌人死亡动画，优化移动、跳跃和受击表现，补充「史前惧兽」的攻击动作。波末单独显示收获收益及属性变化。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.3.0",
+      "file_name": "",
+      "versionCode": 7,
+      "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "背包新增武器本波和上一波伤害统计，部分装备还可查看本局获得的属性、节省的材料和炮塔伤害等。\n角色、道具和升级词条新增属性图标与颜色提示，武器详情标明近战、远战及伤害加成来源。统一词条字号，优化小屏换行和分页。\n点击主要属性可查看本局实际效果，次要属性和「怎么玩」按启用的 DLC 显示相关词条。进化条向右显示机械化，向左显示异变，并修正诱变剂说明。\n新增敌人死亡动画，优化移动、跳跃和受击表现，补充「史前惧兽」的攻击动作。波末单独显示收获收益及属性变化。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.3.0",
+      "file_name": "",
+      "versionCode": 7,
+      "updatelogs": [
+        {
+          "version": "1.3.0",
+          "content": "背包新增武器本波和上一波伤害统计，部分装备还可查看本局获得的属性、节省的材料和炮塔伤害等。\n角色、道具和升级词条新增属性图标与颜色提示，武器详情标明近战、远战及伤害加成来源。统一词条字号，优化小屏换行和分页。\n点击主要属性可查看本局实际效果，次要属性和「怎么玩」按启用的 DLC 显示相关词条。进化条向右显示机械化，向左显示异变，并修正诱变剂说明。\n新增敌人死亡动画，优化移动、跳跃和受击表现，补充「史前惧兽」的攻击动作。波末单独显示收获收益及属性变化。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "pluginInstall": {
+      "plugin": "AtlasHub",
+      "data": {
+        "game_id": "hachimi.brotato"
+      }
+    },
+    "bundledResources": {
+      "required": [
+        {
+          "type": "plugin",
+          "id": "AtlasHub"
+        }
+      ]
+    }
+  }
+}
